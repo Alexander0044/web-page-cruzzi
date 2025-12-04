@@ -1,0 +1,296 @@
+/* ==================================================== */
+/* ========== 1. MERCHANDISE PAGE STYLES ========== */
+/* ==================================================== */
+
+/* Color reference variables */
+:root {
+    --accent-color: #f4d03f;
+    --primary-blue: #003a63; 
+    --text-light: white;
+}
+
+/* Merch page structure */
+.merch-main-content {
+    padding: 20px 0 80px 0;
+}
+
+/* Merch container */
+.merch-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.merch-main-title {
+    font-size: 40px;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.merch-intro {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+/* CRUD/Action button */
+.crud-action-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--primary-blue); 
+    color: var(--text-light);
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background 0.3s;
+    margin-bottom: 30px;
+    text-decoration: none;
+}
+
+.crud-action-button:hover {
+    background: #002037;
+}
+
+/* Product Grid Layout */
+.product-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px;
+    padding-top: 20px;
+    text-align: left;
+}
+
+/* Individual Product Card Style */
+.product-card {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 0; 
+    border-radius: 8px;
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Product Image */
+.product-image {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover;
+}
+
+/* Text content and buttons inside the card */
+.card-content {
+    padding: 15px;
+}
+
+.product-card h3 {
+    color: var(--accent-color);
+    margin-bottom: 8px;
+}
+
+.product-price {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+/* Action buttons */
+.crud-button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+.add-to-cart-button {
+    background-color: var(--accent-color);
+    color: black;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.add-to-cart-button:hover {
+    background-color: white;
+}
+
+.edit-button, .delete-button {
+    font-size: 0.9rem;
+}
+
+.edit-button {
+    background-color: orange;
+    color: black;
+}
+
+.delete-button {
+    background-color: #cc3333;
+    color: white;
+}
+
+/* ==================================================== */
+/* ========== 2. CART/BASKET STYLES ========== */
+/* ==================================================== */
+
+.cart-items-list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.cart-item-image {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+    flex-shrink: 0; 
+}
+
+.cart-item-info {
+    flex-grow: 1;
+}
+
+.cart-item-info h4 {
+    color: var(--accent-color);
+    margin: 0;
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0; 
+}
+
+.cart-qty-button {
+    background: #003a63;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cart-remove-button {
+    background: #cc3333;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cart-summary-box {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    text-align: right;
+}
+
+.cart-summary-box h3 {
+    margin-bottom: 20px;
+}
+
+
+/* ==================================================== */
+/* ========== 3. RESPONSIVE STYLES (MEDIA QUERIES) ========== */
+/* ==================================================== */
+
+/* --- TABLET: Screens up to 992px wide (max-width) --- */
+@media (max-width: 992px) {
+    
+    .merch-container {
+        max-width: 90%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    .product-list-grid {
+        gap: 20px;
+    }
+    
+    .cart-item {
+        padding: 10px;
+    }
+}
+
+/* --- MOBILE: Screens up to 576px wide (max-width) --- */
+@media (max-width: 576px) {
+    
+    .merch-container {
+        max-width: 95%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .merch-main-title {
+        font-size: 32px;
+    }
+
+    .product-list-grid {
+        gap: 15px;
+    }
+    
+    .product-image {
+        height: 200px; 
+    }
+
+    .card-content {
+        padding: 10px;
+    }
+    
+    .crud-button {
+        padding: 10px;
+        margin: 5px 2px;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        padding: 10px;
+    }
+
+    .cart-item-image {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .cart-item-info {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .cart-item-actions {
+        width: 100%;
+        justify-content: space-between; 
+    }
+    
+    .cart-summary-box {
+        text-align: center; 
+    }
+}

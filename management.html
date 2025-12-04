@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Inventario (CRUD)</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header-logo">Cruz Cafune</h1>
+        <nav class="header-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a class="menu-link" href="index.html">Inicio</a></li>
+                <li class="menu-item"><a class="menu-link" href="album.html">Álbum</a></li>
+                <li class="menu-item"><a class="menu-link" href="info.html">Info</a></li>
+                <li class="menu-item"><a class="menu-link" href="reviews.html">Reseñas</a></li>
+                <li class="menu-item"><a class="menu-link" href="merch.html">Merch</a></li>
+                <li class="menu-item"><a class="menu-link" href="cesta.html"><i class="fas fa-shopping-cart"></i>
+                        Cesta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="management-page-content">
+        <div class="form-container">
+            <h1 id="form-title">Añadir Nuevo Producto</h1>
+
+            <form id="merch-form" class="merch-form">
+
+                <input type="hidden" id="product-id" name="product-id" value="">
+
+                <div class="form-group">
+                    <label for="product-name">Nombre del Producto:</label>
+                    <input type="text" id="product-name" class="form-control">
+                    <span class="error-message" id="error-name"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="product-price">Precio (€):</label>
+                    <input type="number" id="product-price" class="form-control" step="0.01">
+                    <span class="error-message" id="error-price"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="product-stock">Stock:</label>
+                    <input type="number" id="product-stock" class="form-control">
+                    <span class="error-message" id="error-stock"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="product-image-url">Ruta de Imagen (img/...):</label>
+                    <input type="text" id="product-image-url" class="form-control">
+                    <span class="error-message" id="error-image-url"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="product-description">Descripción:</label>
+                    <textarea id="product-description" class="form-control" rows="4"></textarea>
+                    <span class="error-message" id="error-description"></span>
+                </div>
+
+                <button type="submit" id="submit-button" class="crud-submit-button">Guardar Producto</button>
+                <a href="merch.html" class="back-link">Cancelar y volver a la lista</a>
+            </form>
+
+            <div id="product-list" class="admin-product-list">
+            </div>
+
+        </div>
+    </main>
+
+    <footer>...</footer>
+
+    <script src="js/crud.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+
+</html>

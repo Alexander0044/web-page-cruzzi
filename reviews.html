@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruz Cafuné | Reseñas y Comentarios</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1 class="header-logo">Cruz Cafune</h1>
+        <nav class="header-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a class="menu-link" href="index.html">Inicio</a></li>
+                <li class="menu-item"><a class="menu-link" href="album.html">Álbum</a></li>
+                <li class="menu-item"><a class="menu-link" href="info.html">Info</a></li>
+                <li class="menu-item"><a class="menu-link" href="reviews.html">Reseñas</a></li>
+                <li class="menu-item"><a class="menu-link" href="merch.html">Merch</a></li>
+                <li class="menu-item"><a class="menu-link" href="cesta.html"><i class="fas fa-shopping-cart"></i>
+                        Cesta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="reviews-main-content">
+        <div class="reviews-container">
+            <h1 class="reviews-main-title">Deja tu Reseña</h1>
+            <p class="reviews-intro">Comparte tu opinión sobre Cruz Cafuné o sus álbumes.</p>
+
+            <form id="review-form" class="review-form">
+
+                <div class="form-group">
+                    <label for="review-author">Tu Nombre o Alias:</label>
+                    <input type="text" id="review-author" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Puntuación:</label>
+                    <div id="review-rating" class="rating-stars">
+                        <input type="hidden" id="rating-value" value="0">
+                        <i class="far fa-star star-icon" data-rating="1"></i>
+                        <i class="far fa-star star-icon" data-rating="2"></i>
+                        <i class="far fa-star star-icon" data-rating="3"></i>
+                        <i class="far fa-star star-icon" data-rating="4"></i>
+                        <i class="far fa-star star-icon" data-rating="5"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-text">Tu Comentario:</label>
+                    <textarea id="review-text" class="form-control" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Publicar Reseña</button>
+            </form>
+
+            <h2 class="reviews-list-title">Comentarios de la Comunidad</h2>
+            <div id="reviews-list" class="reviews-list">
+                <p class="no-reviews-message">Sé el primero en dejar un comentario.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-title">Cruz Cafuné</div>
+        <div class="footer-subtitle">"Me muevo con Dios"</div>
+
+        <div class="social-links">
+            <a
+                href="https://open.spotify.com/intl-es/artist/0jeYkqwckGJoHQhhXwgzk3?si=8NvQ0EZ0SmWxPAKGfxQ1Hw">Spotify</a>
+            <a href="https://www.instagram.com/cruzcafune/">Instagram</a>
+            <a href="https://www.youtube.com/@Cruzzi922">YouTube</a>
+            <a href="https://x.com/CruzCafune">Twitter</a>
+        </div>
+
+        <div class="copyright">© 2025 Inspirado en Cruz Cafuné</div>
+
+    </footer>
+
+    <script src="js/crud.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+
+</html>
