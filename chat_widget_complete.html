@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Cruz Cafuné Style</title>
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+
+<body>
+    <!-- Demo Header -->
+    <div class="demo-header">
+        <h1>Cruz Cafuné</h1>
+        <p style="font-size: 18px; opacity: 0.9;">Chat Demo - Click en el botón flotante</p>
+    </div>
+
+    <!-- ============================================
+         WIDGET CHAT 
+         ============================================ -->
+    
+    <!-- Button -->
+    <button class="chat-button" id="chatButton" aria-label="Abrir chat">
+        <svg viewBox="0 0 24 24">
+            <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/>
+            <path d="M7 9h10v2H7zm0-3h10v2H7zm0 6h7v2H7z"/>
+        </svg>
+        <span class="chat-badge" id="chatBadge" style="display: none;">0</span>
+    </button>
+
+    <!-- Widget chat -->
+    <div class="chat-widget" id="chatWidget">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <h3>💬 Chat Comunitario</h3>
+                <p><span id="onlineCount">0</span> fans conectados</p>
+            </div>
+            <button class="chat-close" id="chatClose" aria-label="Cerrar chat">×</button>
+        </div>
+
+        <!-- Mensajes -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                <h4>Bienvenido al Chat</h4>
+                <p>Comparte tu opinión sobre Cruz Cafuné y conecta con otros fans</p>
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div class="chat-input-area">
+            <div class="username-input-container">
+                <input 
+                    type="text" 
+                    id="usernameInput" 
+                    placeholder="Tu nombre..."
+                    maxlength="20"
+                    autocomplete="off"
+                >
+            </div>
+            <div class="message-input-container">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="Escribe un mensaje..."
+                    maxlength="500"
+                    autocomplete="off"
+                >
+                <button class="send-button" id="sendButton" aria-label="Enviar mensaje">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK Script Chat -->
+    <script type="module" src="js/chat.js"></script>
+</body>
+</html>
